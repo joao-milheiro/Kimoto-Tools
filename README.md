@@ -43,7 +43,7 @@ O ImageMagick depende do Ghostscript para processar ficheiros PDF. **Sem o Ghost
    gswin64c --version
    ```
 
-> **Nota:** O ImageMagick detecta o Ghostscript automaticamente após a instalação, desde que ambos estejam no PATH do sistema.
+> **Nota:** O ImageMagick detecta o Ghostscript automaticamente após a instalação, desde que ambos estejam no PATH do sistema. Pode ser necessário reiniciar após instalar o ImageMagick
 
 ---
 
